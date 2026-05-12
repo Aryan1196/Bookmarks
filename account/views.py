@@ -71,6 +71,7 @@ def register(request):
 
 @login_required
 def edit(request):
+    Profile.objects.get_or_create(user=request.user)
     if request.method == 'POST':
         user_form = UserEditForm(
             instance=request.user,

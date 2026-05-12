@@ -20,5 +20,6 @@ env/
 .Trashes
 ehthumbs.db
 Thumbs.db
-cert.key
-cert.crt
+*.key
+*.crt
+traceback.html

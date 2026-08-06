@@ -69,7 +69,7 @@ A full-featured Django web application that allows users to easily bookmark imag
 ## Usage
 - Register or log in with your Google account.
 - Navigate to the dashboard and drag the "Bookmark it" button to your bookmarks bar.
-- Visit any website, click the bookmarklet, and choose an image to save to your Bookmarks app!
+- Visit any website, click the bookmarklet, and choose an image to save to your Bookmarks app
 
 ## License
 This project is open-source and available under the MIT License.
